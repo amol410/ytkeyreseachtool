@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(which python:*)",
+      "Bash(pip list:*)",
+      "Bash(node --version && npm --version && python --version 2>&1)",
+      "Bash(cd /c/Users/Admin/Desktop/Python/Project/frontend && npm install 2>&1)",
+      "Bash(npx vite:*)",
+      "Bash(curl -s http://localhost:3000 | head -20)",
+      "Bash(pkill -f \"vite\" 2>/dev/null; echo \"done\")",
+      "Bash(cd /c/Users/Admin/Desktop/Python/Project/backend && python manage.py migrate 2>&1)",
+      "Bash(python manage.py makemigrations keywords serp competitors content 2>&1)",
+      "Bash(python manage.py migrate 2>&1)"
+    ]
+  }
+}
